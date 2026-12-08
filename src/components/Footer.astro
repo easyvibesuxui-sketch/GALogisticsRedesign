@@ -75,7 +75,7 @@ const primary = nav.filter((item) => !item.children);
     </div>
 
     <div class="ftr__bar">
-      <p>{footerNote}</p>
+      <p>{footerNote} · <a class="ftr__credit" href="https://www.khomeriki.design/" rel="author">Designed &amp; built by Nodari Khomeriki</a></p>
       <p class="ftr__legal">{site.name} · USDOT registered motor carrier</p>
       <a class="ftr__top" href="#top">
         Back to top
@@ -220,6 +220,8 @@ const primary = nav.filter((item) => !item.children);
   .ftr__top svg { width: 13px; height: 13px; transition: transform 340ms var(--ease-out); }
   .ftr__top:hover { color: var(--fg); }
   .ftr__top:hover svg { transform: translateY(-3px); }
+  .ftr__credit { transition: color 260ms var(--ease-out); }
+  .ftr__credit:hover { color: var(--fg); }
 
   @media (max-width: 1100px) {
     .ftr__grid { grid-template-columns: 1fr 1fr; }
